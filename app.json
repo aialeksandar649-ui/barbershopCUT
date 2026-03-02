@@ -1,12 +1,12 @@
 {
   "expo": {
     "name": "CUT",
-    "slug": "cut",
+    "slug": "cut-barbershop",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "scheme": "cut",
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -22,16 +22,26 @@
         "backgroundColor": "#0D0D0D"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.alekss123.cutbarbershop"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "plugins": ["expo-notifications"],
+    "plugins": [
+      "expo-notifications"
+    ],
     "extra": {
       "eas": {
-        "projectId": "__YOUR_EAS_PROJECT_ID__"
+        "projectId": "00ede88d-deea-4c6c-89db-6ff17a3514b9"
       }
+    },
+    "owner": "alekss123",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/00ede88d-deea-4c6c-89db-6ff17a3514b9"
     }
   }
 }

@@ -207,11 +207,26 @@ Assigns the **barber role to an existing user**:
 
 3. **Run the app**
 
+   **For Expo Go (recommended for quick testing):**
    ```bash
-   npx expo start
+   npm run start:lan
+   ```
+   Then scan the QR code with Expo Go app on your phone (make sure phone and computer are on the same WiFi network).
+
+   **Alternative methods:**
+   ```bash
+   npm start              # Standard start
+   npm run start:tunnel   # Use tunnel if LAN doesn't work
+   npm run start:clear    # Clear cache and restart
    ```
 
-   Then open the app in Expo Go or a development build on iOS/Android.
+   **📱 For detailed Expo Go setup instructions**, see [.expo-go-guide.md](.expo-go-guide.md)
+
+   **For development build:**
+   ```bash
+   npx expo run:android
+   npx expo run:ios
+   ```
 
 ---
 
